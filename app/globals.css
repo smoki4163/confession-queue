@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Georgia, serif;
+  background-color: #F5F0E6;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-church-burgundy text-white rounded-lg font-medium 
+         hover:bg-opacity-90 transition-all disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-church-gold text-church-dark rounded-lg font-medium 
+         hover:bg-opacity-90 transition-all;
+}
+
+.btn-success {
+  @apply px-6 py-3 bg-green-600 text-white rounded-lg font-medium 
+         hover:bg-green-700 transition-all;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-lg p-6 border border-gray-100;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 rounded-lg border-2 border-gray-200 
+         focus:border-church-gold focus:outline-none transition-all;
+}
+
+.queue-number {
+  @apply inline-flex items-center justify-center w-16 h-16 
+         bg-church-burgundy text-white text-2xl font-bold rounded-full;
+}
+
+.queue-number-lg {
+  @apply inline-flex items-center justify-center w-28 h-28 
+         bg-church-burgundy text-white text-5xl font-bold rounded-full
+         shadow-xl;
+}
